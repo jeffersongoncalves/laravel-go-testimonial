@@ -2,6 +2,10 @@
 
 # Laravel Go Testimonial
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-testimonial?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-testimonial/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-testimonial/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-testimonial/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-testimonial?style=flat-square)](LICENSE.md)
+
 Customer testimonials for [Laravel for Go](https://go.laravel.com):
 
 - **Testimonials** in a `testimonials` table: name, optional role, company, avatar and rating, an `order` and an `is_active` flag.
